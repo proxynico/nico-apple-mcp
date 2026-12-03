@@ -1,17 +1,16 @@
 <p align="center">
-  <img src="assets/nico-apple-mcp.png" width="120" alt="Nico Apple MCP icon">
+  <img src="assets/nico-apple-mcp.png" width="96" height="96" alt="nico-apple-mcp icon: Calendar, Notes and Contacts tiles joined at one point">
 </p>
 
-<h1 align="center">Nico Apple MCP</h1>
+<h1 align="center">nico-apple-mcp</h1>
+
+<p align="center"><b>Let your AI assistant run Apple Calendar, Notes, and Contacts on your Mac, without editing the wrong meeting.</b></p>
 
 <p align="center">
-  Let your AI assistant run Apple Calendar, Notes, and Contacts on your Mac, without editing the wrong meeting.
-</p>
-
-<p align="center">
-  <a href="https://github.com/proxynico/nico-apple-mcp/actions/workflows/ci.yml"><img src="https://github.com/proxynico/nico-apple-mcp/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-  <img src="https://img.shields.io/badge/macOS-14%2B-black?logo=apple" alt="macOS 14+">
-  <img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT license">
+  <a href="https://github.com/proxynico/nico-apple-mcp/releases/latest"><img src="https://img.shields.io/github/v/release/proxynico/nico-apple-mcp?display_name=tag&sort=semver" alt="Release"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="License: MIT"></a>
+  <a href="#install"><img src="https://img.shields.io/badge/platform-macOS%2014%2B-lightgrey" alt="Platform: macOS 14+"></a>
+  <a href="https://modelcontextprotocol.io/"><img src="https://img.shields.io/badge/MCP-server-55B8FF" alt="MCP server"></a>
 </p>
 
 <p align="center">
@@ -64,7 +63,7 @@ Not in Contacts yet: Tom Becker <tom@harbourline.example>, Sam Wu <sam.wu@kestre
 
 With `saveNote: true` the brief is also saved to Apple Notes, so it's on your phone when you walk in.
 
-## Things you can ask
+## Try asking
 
 - "What's on tomorrow, and who am I meeting?"
 - "Prep me for Thursday and save it to Notes."
@@ -72,15 +71,6 @@ With `saveNote: true` the brief is also saved to Apple Notes, so it's on your ph
 - "Move this week's 1:1 with Priya to 4pm. Just this week."
 - "Find my note about the Shenzhen trip and add today's update to it."
 - "Delete the test event I made earlier. Show me first."
-
-## Tools
-
-| App | Tools |
-| --- | --- |
-| Calendar | `calendar_list_calendars`, `calendar_search_events`, `calendar_create_event`, `calendar_update_event`, `calendar_delete_event` |
-| Notes | `notes_list_folders`, `notes_list`, `notes_search`, `notes_read`, `notes_create`, `notes_append`, `notes_move`, `notes_update`, `notes_delete` |
-| Contacts | `contacts_list`, `contacts_search`, `contacts_get`, `contacts_create`, `contacts_update`, `contacts_delete` |
-| Across apps | `meeting_prep`, `doctor` |
 
 ## Install
 
@@ -123,6 +113,15 @@ codex mcp add nico-apple-mcp -- bun run /path/to/nico-apple-mcp/src/index.ts
 ```
 
 Restart the assistant after registering or updating.
+
+## Tools
+
+| App | Tools |
+| --- | --- |
+| Calendar | `calendar_list_calendars`, `calendar_search_events`, `calendar_create_event`, `calendar_update_event`, `calendar_delete_event` |
+| Notes | `notes_list_folders`, `notes_list`, `notes_search`, `notes_read`, `notes_create`, `notes_append`, `notes_move`, `notes_update`, `notes_delete` |
+| Contacts | `contacts_list`, `contacts_search`, `contacts_get`, `contacts_create`, `contacts_update`, `contacts_delete` |
+| Across apps | `meeting_prep`, `doctor` |
 
 ## Permissions
 
@@ -191,4 +190,4 @@ The logo master is `assets/nico-apple-mcp.svg`; `assets/favicon.svg` keeps the s
 
 ## License
 
-MIT
+[MIT](LICENSE)
